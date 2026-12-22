@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+:root { --bg: #0a0d1a; --card: #12172a; --line: #262d47; --text: #eef1fb; --dim: #9aa3c0; color-scheme: dark; }
+:root[data-theme='light'] { --bg: #f5f6fb; --card: #ffffff; --line: #d9dded; --text: #151a2d; --dim: #525a76; color-scheme: light; }
+body { background: radial-gradient(ellipse at top, color-mix(in srgb, #6d4dff 14%, var(--bg)), var(--bg) 60%) fixed; color: var(--text); min-height: 100vh; font-family: Inter, 'Segoe UI', system-ui, sans-serif; }
+@layer components {
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: 1.25rem; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: .7rem; border: 1px solid var(--line); background: var(--card); padding: .55rem 1rem; font-weight: 600; font-size: .9rem; cursor: pointer; transition: filter .15s, transform .15s; }
+  .btn:hover:not(:disabled) { filter: brightness(1.2); }
+  .btn:active:not(:disabled) { transform: scale(.98); }
+  .btn:disabled { opacity: .4; cursor: default; }
+  .btn-primary { background: linear-gradient(100deg, #3b6cff, #7c4dff); border-color: transparent; color: #fff; }
+  .input { background: var(--bg); border: 1px solid var(--line); border-radius: .6rem; padding: .45rem .7rem; max-width: 100%; }
+  .dim { color: var(--dim); }
+}
+:focus-visible { outline: 2px solid #7aa2ff; outline-offset: 2px; }
+.fade-in { animation: fade .25s ease-out; }
+@keyframes fade { from { opacity: 0; transform: translateX(8px); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

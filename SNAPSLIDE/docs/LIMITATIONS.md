@@ -1,0 +1,12 @@
+# Known limitations
+- Real finger-snap accuracy is unmeasured. A noisy hall, a distant microphone or applause can cause misses or false triggers. Rehearse, and keep a backup control.
+- A snap acts after about 0.8 s (timing window plus analysis). Disabling double and triple snaps makes "next" faster.
+- Windows "audio enhancements" or a noise-suppressing microphone driver may remove snaps; turn them off.
+- No animations or transitions from your file; slides are still images (the app adds its own fade). Videos and links do not play.
+- Built-in PPTX rendering is approximate: no charts, SmartArt, gradients, picture backgrounds, rotation, custom shapes or EMF/WMF. Use LibreOffice or export to PDF.
+- PPT and ODP require LibreOffice.
+- Voice commands are English only, need Chrome or Edge, and by default work only with an on-device speech model. Voice cannot enter fullscreen (browsers require a click or key).
+- Not built: webcam gestures (optional in the brief) and AI assistant features.
+- Snap detection may pause if the presentation window is minimised or the laptop sleeps.
+- The Audience window needs the same browser on the same computer.
+- Phone and tablet layouts were only checked for width; microphone behaviour there is untested.
