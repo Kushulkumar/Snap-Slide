@@ -23,7 +23,7 @@ A hands-free presentation controller and slide editor powered by **sound detecti
 ---
 
 ## 🚀 Getting Started
-run the start.bat
+run the ###*start.bat*
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com
