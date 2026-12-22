@@ -28,3 +28,5 @@ A hands-free presentation controller and slide editor powered by **sound detecti
 ```bash
 git clone https://github.com
 cd Snap-Slide/SNAPSLIDE
+
+run the start.bat
