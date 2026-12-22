@@ -1,2 +1,3 @@
 # Snap-Slide
-sound detection slide mover
+sound detection slide mover and editor
+
